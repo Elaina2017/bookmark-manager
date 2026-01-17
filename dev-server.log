@@ -1,0 +1,14 @@
+
+> ai-bookmark-manager@1.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 333 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+4:45:09 PM [vite] .env.local changed, restarting server...
+4:45:09 PM [vite] server restarted.
+4:46:38 PM [vite] vite.config.ts changed, restarting server...
+4:46:38 PM [vite] server restarted.
+2:03:22 AM [vite] page reload index.html

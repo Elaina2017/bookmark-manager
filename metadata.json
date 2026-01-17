@@ -1,0 +1,5 @@
+{
+  "name": "ToolKit AI Dashboard",
+  "description": "A visual dashboard to organize AI tools and websites with automatic categorization powered by Gemini.",
+  "requestFramePermissions": []
+}
